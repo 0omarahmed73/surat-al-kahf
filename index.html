@@ -169,6 +169,7 @@ section{position:relative}
 .dam-steps button{width:100%;text-align:start;display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;border:1px solid var(--line);transition:background-color .35s,border-color .35s,opacity .35s,transform .35s var(--ease)}
 .dam-steps button .n{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:600 16px var(--display);border:1.5px solid var(--accent);color:var(--accent)}
 .dam-steps button .t{font:600 18px/1.4 var(--display)}
+.dam-steps button .t .why{display:block;font:400 14px/1.7 var(--body);font-style:normal;color:var(--muted);margin-top:4px}
 .dam-steps button .t small{display:block;font:400 22px/1.7 var(--quran);color:var(--muted)}
 .dam-steps button:disabled{opacity:.32;cursor:not-allowed}
 .dam-steps button.is-next{border-color:var(--accent)}
@@ -573,7 +574,7 @@ footer{border-top:1px solid var(--line);padding-block:60px 40px}
         <ol class="dam-steps">
           <li><button type="button" data-step="0" class="is-next" data-cursor="هات"><span class="n">١</span><span class="t">هاتوا قطع الحديد<small>آتُونِي زُبَرَ الْحَدِيدِ</small></span></button></li>
           <li><button type="button" data-step="1" disabled data-cursor="ساوي"><span class="n">٢</span><span class="t">رصّوه لحد ما يساوي الجبلين<small>حَتَّىٰ إِذَا سَاوَىٰ بَيْنَ الصَّدَفَيْنِ</small></span></button></li>
-          <li><button type="button" data-step="2" disabled data-cursor="انفخ"><span class="n">٣</span><span class="t">انفخوا لحد ما يبقى نار<small>قَالَ انفُخُوا حَتَّىٰ إِذَا جَعَلَهُ نَارًا</small></span></button></li>
+          <li><button type="button" data-step="2" disabled data-cursor="انفخ"><span class="n">٣</span><span class="t">انفخوا بالمنافخ لحد ما الحديد يبقى نار<small>قَالَ انفُخُوا حَتَّىٰ إِذَا جَعَلَهُ نَارًا</small><em class="why">النفخ هنا بالمنافخ (الكير) على النار اللي حوالين الحديد، عشان تولّع أكتر ويسخن الحديد لحد ما يحمرّ ويبقى كأنه نار.</em></span></button></li>
           <li><button type="button" data-step="3" disabled data-cursor="صُب"><span class="n">٤</span><span class="t">صُبّوا النحاس المدوّب فوقه<small>قَالَ آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا</small></span></button></li>
         </ol>
         <div class="dam-result" aria-live="polite">
