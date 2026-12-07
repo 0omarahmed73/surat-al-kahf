@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surat Al-Kahf · Four stories, four trials</title>
+<meta name="description" content="An interactive walk through Surat Al-Kahf: four stories about four trials, and how their narrative pattern makes the surah easy to memorize.">
+<link rel="alternate" hreflang="ar" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="is-loading">
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor-ring"><span></span></div><div class="cursor-dot"></div></div>
+
+<!-- Splash: the cave mouth, 309 years, waking up -->
+<div id="splash" role="presentation">
+  <div class="splash-inner">
+    <svg class="splash-arch" viewBox="0 0 200 240" aria-hidden="true">
+      <defs><clipPath id="archClip"><path d="M20 240 V110 A80 80 0 0 1 180 110 V240 Z"/></clipPath></defs>
+      <g clip-path="url(#archClip)"><rect class="arch-fill" x="0" y="240" width="200" height="240" fill="#F0B44C"/></g>
+      <path class="arch-line" d="M20 240 V110 A80 80 0 0 1 180 110 V240"/>
+    </svg>
+    <p class="splash-ayah" lang="ar" dir="rtl">إِذْ أَوَى الْفِتْيَةُ إِلَى الْكَهْفِ</p>
+    <p class="splash-count"><b>0</b>years in the cave</p>
+  </div>
+  <button class="splash-skip" type="button">Skip</button>
+</div>
+
+<nav class="nav" aria-label="Stories">
+  <a class="brand" href="#top" data-cursor="Top">Al-Kahf</a>
+  <ul class="nav-links">
+    <li><a href="#cave" data-cursor="Faith">Faith</a></li>
+    <li><a href="#garden" data-cursor="Wealth">Wealth</a></li>
+    <li><a href="#knowledge" data-cursor="Knowledge">Knowledge</a></li>
+    <li><a href="#power" data-cursor="Power">Power</a></li>
+    <li class="lang-link"><a href="/" lang="ar" hreflang="ar" data-cursor="عربي">عربي</a></li>
+  </ul>
+</nav>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top" data-theme="cave">
+  <div class="hero-dark" aria-hidden="true"><svg class="rock" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"></svg></div>
+  <div class="hero-lit" aria-hidden="true">
+    <svg class="rock" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"></svg>
+    <div class="hero-words" lang="ar" dir="rtl">
+      <span style="top:16%;right:8%">إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ</span>
+      <span style="top:30%;left:6%">وَكَانَ لَهُ ثَمَرٌ</span>
+      <span style="top:44%;right:30%">هَلْ أَتَّبِعُكَ عَلَىٰ أَن تُعَلِّمَنِ</span>
+      <span style="top:22%;left:36%">آتُونِي زُبَرَ الْحَدِيدِ</span>
+      <span style="top:58%;left:14%">وَلَبِثُوا فِي كَهْفِهِمْ</span>
+      <span style="top:8%;left:62%">مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ</span>
+      <span style="top:36%;right:60%">حَتَّىٰ إِذَا رَكِبَا فِي السَّفِينَةِ</span>
+      <span style="top:52%;right:4%">هَٰذَا رَحْمَةٌ مِّن رَّبِّي</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h1 class="hero-title">
+      <span class="line"><span>Surat Al-Kahf</span></span>
+      <span class="line"><span class="thin">Four stories,</span></span>
+      <span class="line"><span>four trials.</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-sub">One of the easiest surahs to memorize, even if you never set out to, because it is built on a <em>narrative pattern</em>: connected events, each with a beginning, a middle and an end.</p>
+      <div>
+        <a class="btn" href="#pattern" data-cursor="Go">Start the journey
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <p class="hint js-hint">Move your mouse. The light follows you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PATTERN -->
+<section class="sec-pad" id="pattern" data-theme="pattern">
+  <div class="wrap pattern-grid">
+    <div>
+      <h2 class="h2 rv">Your mind remembers stories, not facts</h2>
+      <p class="lede rv">The human mind recalls connected events far more easily than scattered information. Surat Al-Kahf tells four stories, and each one has a beginning, a middle and an end. Learn the chain, and the verses follow.</p>
+    </div>
+    <ul class="arcs">
+      <li class="arc-row rv"><a href="#cave" data-cursor="Enter"><span class="arc-name">People of the Cave<small>The trial of faith</small></span>
+        <span class="chain"><i>Faith</i><b></b><i>Escape</i><b></b><i>Sleep</i><b></b><i>Awakening</i></span></a></li>
+      <li class="arc-row rv"><a href="#garden" data-cursor="Enter"><span class="arc-name">Owner of the Two Gardens<small>The trial of wealth</small></span>
+        <span class="chain"><i>Blessing</i><b></b><i>Arrogance</i><b></b><i>Advice</i><b></b><i>Loss</i></span></a></li>
+      <li class="arc-row rv"><a href="#knowledge" data-cursor="Enter"><span class="arc-name">Moses and Al-Khidr<small>The trial of knowledge</small></span>
+        <span class="chain"><i>Journey</i><b></b><i>Three events</i><b></b><i>Explanation</i></span></a></li>
+      <li class="arc-row rv"><a href="#power" data-cursor="Enter"><span class="arc-name">Dhul-Qarnayn<small>The trial of power</small></span>
+        <span class="chain"><i>Journey</i><b></b><i>Meeting peoples</i><b></b><i>Building the barrier</i></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 1. CAVE -->
+<section class="story" id="cave" data-theme="cave">
+  <div class="wrap story-pin">
+    <div>
+      <p class="story-label">The trial of faith</p>
+      <h2 class="story-title">People of the Cave</h2>
+      <ol class="steps"><li>Faith</li><li>Escape</li><li>Sleep</li><li>Awakening</li></ol>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <g class="c-stars" fill="#EDE4CF">
+          <circle cx="60" cy="60" r="1.6"/><circle cx="120" cy="30" r="1.2"/><circle cx="330" cy="50" r="1.8"/><circle cx="280" cy="22" r="1.1"/><circle cx="360" cy="110" r="1.3"/><circle cx="30" cy="140" r="1.2"/><circle cx="200" cy="18" r="1.4"/>
+        </g>
+        <path d="M0 400 V250 Q20 120 120 90 Q200 60 280 90 Q380 120 400 250 V400 Z" fill="#17283A"/>
+        <path class="c-mouth" d="M120 400 V280 A80 80 0 0 1 280 280 V400 Z" fill="#081018"/>
+        <path class="c-light" d="M120 400 V280 A80 80 0 0 1 280 280 V400 Z" fill="#F0B44C" opacity="0"/>
+        <g class="c-lamp" opacity="0"><circle cx="200" cy="300" r="34" fill="#F0B44C" opacity=".18"/><circle cx="200" cy="300" r="6" fill="#F0B44C"/></g>
+        <g class="c-youth" fill="#EDE4CF">
+          <circle cx="40" cy="372" r="8"/><circle cx="62" cy="372" r="8"/><circle cx="84" cy="372" r="8"/>
+        </g>
+        <text class="c-count" x="200" y="200" text-anchor="middle" font-family="Alexandria" font-weight="900" font-size="64" fill="#F0B44C" opacity="0">0</text>
+        <text class="c-count-l" x="200" y="232" text-anchor="middle" font-family="Alexandria" font-size="15" fill="#EDE4CF" opacity="0">years asleep</text>
+      </svg>
+      <p class="v-caption"></p>
+    </div>
+  </div>
+
+  <div class="wrap story-body">
+    <div class="body-grid">
+      <div class="prose rv">
+        <p>This is the moment a person finds themselves caught between standing up for their faith and the pressure of the society around them, with customs and traditions that wrong that faith.</p>
+        <p>The People of the Cave were young men who believed in God, but their people held a different creed, and they faced heavy pressure because of their belief. So God tells you:</p>
+      </div>
+      <div class="life rv">
+        <h3>Where does this trial show up in our lives?</h3>
+        <ul>
+          <li>When you are afraid to hold on to your faith because people might mock you.</li>
+          <li>When you have to choose between pleasing God and pleasing society.</li>
+          <li>When practicing your faith gets hard because of pressure from the people around you.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="ayah rv" lang="ar" dir="rtl">إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى</p>
+    <p class="tr rv">“Indeed, they were youths who believed in their Lord, and We increased them in guidance.” <cite>(18:13)</cite></p>
+    <div class="prose rv"><p>They chose faith, so God increased them in guidance: their hearts could now tell right from wrong, and hold firm to their faith and its teachings rather than to the customs of their society.</p></div>
+    <div class="message"><span>The message</span><p class="split">Don't let your fear of people grow bigger than your fear of God.</p>
+      <p class="prose rv" style="font:inherit;margin-top:14px;max-width:60ch;color:var(--muted)">And don't let your fear of customs and traditions push you to read God's words the way that suits you.</p></div>
+  </div>
+</section>
+
+<!-- 2. GARDEN -->
+<section class="story" id="garden" data-theme="garden">
+  <div class="wrap story-pin">
+    <div>
+      <p class="story-label">The trial of wealth</p>
+      <h2 class="story-title">Owner of the Two Gardens</h2>
+      <ol class="steps"><li>Blessing</li><li>Arrogance</li><li>Advice</li><li>Loss</li></ol>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <path d="M0 330 H400 V400 H0Z" fill="#20331F"/>
+        <path class="g-river" d="M0 352 C80 340 140 366 200 352 S320 340 400 352" stroke="#6FB3D9" stroke-width="6" fill="none" opacity=".7"/>
+        <g class="g-garden" id="gardenA"></g>
+        <g class="g-garden" id="gardenB"></g>
+        <text class="g-say" x="200" y="70" text-anchor="middle" font-family="Alexandria" font-size="19" fill="#EDE4CF" opacity="0">“I am greater than you in wealth”</text>
+        <text class="g-advice" x="200" y="70" text-anchor="middle" font-family="Alexandria" font-size="17" fill="#C9DD8E" opacity="0">“What Allah willed; no power but in Allah”</text>
+      </svg>
+      <p class="v-caption"></p>
+    </div>
+  </div>
+
+  <div class="wrap story-body">
+    <div class="body-grid">
+      <div class="prose rv">
+        <p>This is when a person owns enough money to believe they no longer need God, and that their money can buy them health, shield them from life's disasters, and secure the hereafter.</p>
+        <p>Here is a man who owned two gardens, full of fruit, water and crops. But he became arrogant about God's blessing and started telling his friend:</p>
+        <p class="ayah ayah-sm" lang="ar" dir="rtl">أَنَا أَكْثَرُ مِنكَ مَالًا وَأَعَزُّ نَفَرًا</p>
+        <p class="tr sm">“I am greater than you in wealth and mightier in men.” <cite>(18:34)</cite></p>
+        <p>Then he told him that nothing could ever happen to his gardens. They would last, and no one could destroy them:</p>
+        <p class="ayah ayah-sm" lang="ar" dir="rtl">مَا أَظُنُّ أَن تَبِيدَ هَٰذِهِ أَبَدًا</p>
+        <p class="tr sm">“I do not think that this will perish, ever.” <cite>(18:35)</cite></p>
+        <p>So he believed two things: that his wealth was his own doing and proof that he was better, and that fate could never change and the blessing could never fade, so he could do as he pleased and be arrogant about it. <strong>The result: his garden was destroyed, and he was left grieving over it.</strong></p>
+      </div>
+      <div class="life rv">
+        <h3>Where does this trial show up in our lives?</h3>
+        <ul>
+          <li>When we start measuring people by what they own, not by their faith or their character. “Money can buy anything.”</li>
+          <li>When we think success is in our own hands, not God's. Others work harder than you; it is God's wisdom.</li>
+          <li>When we let money control us and become its slaves, instead of being the ones in control of it.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="ayah rv" lang="ar" dir="rtl">وَأُحِيطَ بِثَمَرِهِ فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَىٰ مَا أَنفَقَ فِيهَا</p>
+    <p class="tr rv">“And his fruits were encompassed by ruin, so he began to turn his hands about in dismay over what he had spent on it.” <cite>(18:42)</cite></p>
+    <div class="message"><span>The message</span><p class="split">Own wealth, but never let wealth own your heart.</p></div>
+  </div>
+</section>
+
+<!-- 3. KNOWLEDGE -->
+<section class="story" id="knowledge" data-theme="sea">
+  <div class="wrap story-pin">
+    <div>
+      <p class="story-label">The trial of knowledge</p>
+      <h2 class="story-title">Moses and Al-Khidr</h2>
+      <ol class="steps"><li>Journey</li><li>Three events</li><li>Explanation</li></ol>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <path class="k-path" d="M360 330 C300 330 300 250 240 240 S150 180 120 150 S60 80 40 70" fill="none" stroke="#6FB3D9" stroke-width="2.5" stroke-dasharray="6 8"/>
+        <g class="k-node" transform="translate(240 240)"><circle r="30" fill="#0D2233" stroke="#6FB3D9" stroke-width="2"/><text class="k-q" y="12" text-anchor="middle" font-family="Alexandria" font-weight="800" font-size="34" fill="#6FB3D9">?</text><text y="56" text-anchor="middle" font-family="Alexandria" font-size="14" fill="#EDE4CF">The ship</text></g>
+        <g class="k-node" transform="translate(120 150)"><circle r="30" fill="#0D2233" stroke="#6FB3D9" stroke-width="2"/><text class="k-q" y="12" text-anchor="middle" font-family="Alexandria" font-weight="800" font-size="34" fill="#6FB3D9">?</text><text y="56" text-anchor="middle" font-family="Alexandria" font-size="14" fill="#EDE4CF">The boy</text></g>
+        <g class="k-node" transform="translate(40 70)"><circle r="30" fill="#0D2233" stroke="#6FB3D9" stroke-width="2"/><text class="k-q" y="12" text-anchor="middle" font-family="Alexandria" font-weight="800" font-size="34" fill="#6FB3D9">?</text><text y="56" text-anchor="middle" font-family="Alexandria" font-size="14" fill="#EDE4CF">The wall</text></g>
+        <g class="k-start" transform="translate(360 330)"><circle r="9" fill="#EDE4CF"/><text x="22" y="34" text-anchor="end" font-family="Alexandria" font-size="14" fill="#EDE4CF">Where the two seas meet</text></g>
+      </svg>
+      <p class="v-caption"></p>
+    </div>
+  </div>
+
+  <div class="wrap story-body">
+    <div class="prose rv">
+      <p>This is when a person believes they hold the knowledge of the world, and can analyze, understand and comment on everything happening around them.</p>
+      <p>Moses, peace be upon him, came to believe he knew everything, so God commanded him to seek out a servant who had been given mercy and knowledge from God Himself. Then three events took place. <strong>See each event through Moses' eyes first, then flip the card.</strong></p>
+    </div>
+
+    <div class="events">
+      <div class="event rv">
+        <div class="event-inner">
+          <div class="face face-front">
+            <span class="num">1</span><h4>Damaging the ship</h4>
+            <p>Al-Khidr makes a hole in the ship carrying them, a ship that belonged to poor people. Moses is shocked and says:</p>
+            <p class="ayah ayah-sm" lang="ar" dir="rtl">أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا لَقَدْ جِئْتَ شَيْئًا إِمْرًا</p>
+            <p class="tr sm">“Have you torn it open to drown its people? You have done a grave thing.” <cite>(18:71)</cite></p>
+            <span class="tap">Flip the card to see the wisdom</span>
+          </div>
+          <div class="face face-back">
+            <span class="num">1</span><h4>What Moses couldn't see</h4>
+            <p>The ship belonged to poor people who worked at sea, and ahead of them was a king who seized every sound ship by force. A small flaw saved their whole livelihood.</p>
+            <span class="tap">Flip back</span>
+          </div>
+        </div>
+        <button type="button" aria-label="Flip the ship card" data-cursor="Flip"></button>
+      </div>
+      <div class="event rv">
+        <div class="event-inner">
+          <div class="face face-front">
+            <span class="num">2</span><h4>Killing the boy</h4>
+            <p>After they left the ship, they met a young boy, and Al-Khidr killed him. This time Moses objected even more strongly:</p>
+            <p class="ayah ayah-sm" lang="ar" dir="rtl">أَقَتَلْتَ نَفْسًا زَكِيَّةً بِغَيْرِ نَفْسٍ لَّقَدْ جِئْتَ شَيْئًا نُّكْرًا</p>
+            <p class="tr sm">“Have you killed a pure soul for other than a soul? You have done a deplorable thing.” <cite>(18:74)</cite></p>
+            <span class="tap">Flip the card to see the wisdom</span>
+          </div>
+          <div class="face face-back">
+            <span class="num">2</span><h4>What Moses couldn't see</h4>
+            <p>Had the boy grown up, he would have become a disbeliever and a corrupter, and a source of misery for his believing parents. So God chose to give them another child, purer and more merciful.</p>
+            <span class="tap">Flip back</span>
+          </div>
+        </div>
+        <button type="button" aria-label="Flip the boy card" data-cursor="Flip"></button>
+      </div>
+      <div class="event rv">
+        <div class="event-inner">
+          <div class="face face-front">
+            <span class="num">3</span><h4>Rebuilding the wall</h4>
+            <p>They reached a town and asked for food and hospitality, but the people refused. They found a wall about to collapse, and Al-Khidr straightened it for nothing. So Moses said:</p>
+            <p class="ayah ayah-sm" lang="ar" dir="rtl">لَوْ شِئْتَ لَاتَّخَذْتَ عَلَيْهِ أَجْرًا</p>
+            <p class="tr sm">“If you wished, you could have taken a payment for it.” <cite>(18:77)</cite></p>
+            <span class="tap">Flip the card to see the wisdom</span>
+          </div>
+          <div class="face face-back">
+            <span class="num">3</span><h4>What Moses couldn't see</h4>
+            <p>The wall belonged to two orphan boys, and beneath it lay a treasure that was theirs. Al-Khidr kept it standing until they grew up and could dig it out, as a mercy from God. Had it fallen early, the treasure would have been exposed and lost to them.</p>
+            <span class="tap">Flip back</span>
+          </div>
+        </div>
+        <button type="button" aria-label="Flip the wall card" data-cursor="Flip"></button>
+      </div>
+    </div>
+
+    <div class="body-grid" style="margin-top:clamp(60px,10vh,110px)">
+      <div class="life rv">
+        <h3>Where does this trial show up in our lives?</h3>
+        <ul>
+          <li>Being deceived by what we know, and not seeing the limits of human knowledge.</li>
+          <li>Believing we can speak and give advice on everything because we know everything.</li>
+          <li>Never saying “I don't know”, even though we never truly know.</li>
+        </ul>
+      </div>
+      <div class="message" style="margin-top:0"><span>The message</span><p class="split">What you see right now is not the whole picture.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. POWER -->
+<section class="story" id="power" data-theme="iron">
+  <div class="wrap story-pin">
+    <div>
+      <p class="story-label">The trial of power</p>
+      <h2 class="story-title">Dhul-Qarnayn</h2>
+      <ol class="steps"><li>Journey</li><li>Meeting peoples</li><li>Building the barrier</li></ol>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <line x1="0" y1="300" x2="400" y2="300" stroke="rgba(237,228,207,.25)" stroke-width="1.5"/>
+        <circle class="p-sun" cx="200" cy="120" r="26" fill="#E8763A"/>
+        <text class="p-west" x="76" y="330" text-anchor="middle" font-family="Alexandria" font-size="14" fill="#EDE4CF" opacity="0">Sunset</text>
+        <text class="p-east" x="324" y="330" text-anchor="middle" font-family="Alexandria" font-size="14" fill="#EDE4CF" opacity="0">Sunrise</text>
+        <g class="p-people" fill="#EDE4CF" opacity="0">
+          <circle cx="60" cy="290" r="6"/><circle cx="76" cy="290" r="6"/><circle cx="92" cy="290" r="6"/>
+          <circle cx="308" cy="290" r="6"/><circle cx="324" cy="290" r="6"/><circle cx="340" cy="290" r="6"/>
+        </g>
+        <g class="p-mtn" opacity="0">
+          <path d="M70 300 L150 130 L175 300Z" fill="#3A2E2A"/>
+          <path d="M225 300 L250 130 L330 300Z" fill="#3A2E2A"/>
+          <rect class="p-wall" x="160" y="150" width="80" height="150" fill="#E8763A" transform-origin="200 300"/>
+        </g>
+      </svg>
+      <p class="v-caption"></p>
+    </div>
+  </div>
+
+  <div class="wrap story-body">
+    <div class="body-grid">
+      <div class="prose rv">
+        <p>People asked the Prophet ﷺ about Dhul-Qarnayn, and God told him that he was a man He had established on earth, giving him power, authority and the means to achieve what he set out to do.</p>
+        <p>He set out on a journey until he reached what the Quran calls the setting place of the sun, and found a people there. God gave him the choice in how to deal with them: punish those who did wrong, or treat the believers and the righteous well. His answer: he would hold the wrongdoer to account, and whoever believed and did good would have the best reward.</p>
+        <p>He continued in another direction until he reached the rising place of the sun, and found a people living in the open, with nothing to shelter them from the sun. Then he reached a place between two great mountains, and found a people suffering from Gog and Magog. The Quran describes them:</p>
+        <p class="ayah ayah-sm" lang="ar" dir="rtl">لَا يَكَادُونَ يَفْقَهُونَ قَوْلًا</p>
+        <p class="tr sm">“…who could hardly understand speech.” <cite>(18:93)</cite></p>
+        <p>Still, they managed to get their request across: Gog and Magog were spreading corruption in the land, and they offered him money to build a barrier that would keep them out.</p>
+      </div>
+      <div class="prose rv">
+        <p><strong>This is where Dhul-Qarnayn's character shows.</strong> He didn't exploit their fear, and he didn't say “Pay me and I'll do what you want.” He told them:</p>
+        <p class="ayah ayah-sm" lang="ar" dir="rtl">مَا مَكَّنِّي فِيهِ رَبِّي خَيْرٌ فَأَعِينُونِي بِقُوَّةٍ</p>
+        <p class="tr sm">“That in which my Lord has established me is better, but assist me with strength.” <cite>(18:95)</cite></p>
+        <p>In other words: what God has given me in power and means is enough, but help me with your effort and work. Then he started asking them for building materials.</p>
+      </div>
+    </div>
+
+    <h3 class="h2 rv" style="font-size:clamp(30px,3.6vw,52px);margin-top:clamp(70px,10vh,120px)">Build the barrier yourself</h3>
+    <p class="lede rv" style="margin-top:10px">The same steps as in the verse, in order. Press each step.</p>
+    <div class="dam">
+      <div class="dam-stage rv">
+        <svg viewBox="0 0 400 300" aria-label="Illustration of the barrier between the two mountains">
+          <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2A061"/><stop offset=".5" stop-color="#B8642F"/><stop offset="1" stop-color="#E58B4E"/></linearGradient></defs>
+          <g class="gog" fill="#9A8F86"></g>
+          <path d="M0 300 L0 120 L60 40 L120 90 L150 300Z" fill="#3A2E2A"/>
+          <path d="M400 300 L400 110 L340 30 L280 95 L250 300Z" fill="#3A2E2A"/>
+          <g class="blocks"></g>
+          <rect class="copper" x="150" y="40" width="100" height="260" fill="url(#copper)" opacity="0" transform-origin="200 40"/>
+          <line x1="0" y1="299" x2="400" y2="299" stroke="rgba(237,228,207,.2)"/>
+        </svg>
+      </div>
+      <div>
+        <ol class="dam-steps">
+          <li><button type="button" data-step="0" class="is-next" data-cursor="Bring"><span class="n">1</span><span class="t">Bring sheets of iron<small lang="ar">آتُونِي زُبَرَ الْحَدِيدِ</small></span></button></li>
+          <li><button type="button" data-step="1" disabled data-cursor="Stack"><span class="n">2</span><span class="t">Stack them level with the mountains<small lang="ar">حَتَّىٰ إِذَا سَاوَىٰ بَيْنَ الصَّدَفَيْنِ</small></span></button></li>
+          <li><button type="button" data-step="2" disabled data-cursor="Blow"><span class="n">3</span><span class="t">Blow with bellows until the iron turns to fire<small lang="ar">قَالَ انفُخُوا حَتَّىٰ إِذَا جَعَلَهُ نَارًا</small><em class="why">The blowing here means working bellows on the fire around the iron, feeding it air so it burns hotter, until the iron glows red as if it were fire itself.</em></span></button></li>
+          <li><button type="button" data-step="3" disabled data-cursor="Pour"><span class="n">4</span><span class="t">Pour molten copper over it<small lang="ar">قَالَ آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا</small></span></button></li>
+        </ol>
+        <div class="dam-result" aria-live="polite">
+          <p class="ayah" lang="ar" dir="rtl">هَٰذَا رَحْمَةٌ مِّن رَّبِّي</p>
+          <button type="button" class="dam-reset" data-cursor="Again">Build it again</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="body-grid" style="margin-top:clamp(60px,10vh,110px)">
+      <div class="prose rv">
+        <p>The result? A barrier so strong that Gog and Magog could neither climb over it nor break through it.</p>
+        <p>Once he finished, he could have boasted: I am the great king who protected the people and built the barrier. Instead, he said something remarkable: <strong>“This is a mercy from my Lord.”</strong> The credit is not mine; it comes from God's mercy.</p>
+      </div>
+      <div class="life rv">
+        <h3>Where does this trial show up in our lives?</h3>
+        <ul>
+          <li>Being deceived by authority and influence, and believing you are above others because of your position.</li>
+          <li>Forgetting that position, strength and power are not ours. They are a trust and a test from God.</li>
+          <li>Using a position to control people, impose opinions, and take revenge on those who disagree with us.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="message"><span>The message</span><p class="split">Power is a trust, and all credit belongs to God.</p></div>
+  </div>
+</section>
+
+<!-- REMEMBER -->
+<section class="sec-pad" id="remember" data-theme="cave">
+  <div class="wrap">
+    <h2 class="h2 rv">Test your memory</h2>
+    <p class="lede rv">Pick a story and put its events in the right order. Get all four right, and the four trials are yours to keep.</p>
+
+    <div class="quiz rv">
+      <div class="tabs" role="tablist"></div>
+      <div class="slots"></div>
+      <div class="pool"></div>
+      <p class="quiz-msg" aria-live="polite"></p>
+      <p class="quiz-hint">Press the event that comes next.</p>
+    </div>
+
+    <div style="margin-top:clamp(90px,14vh,160px)">
+      <p class="closing split">To memorize the Quran faster, you need to understand it and reflect on its meanings.</p>
+      <p class="closing-p rv">And to learn any other skill faster, tie it to events and follow its narrative pattern. Don't learn it in isolation, or it will slip away. Keep reading Surat Al-Kahf, so the four trials always stay in mind.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer data-theme="cave">
+  <div class="wrap">
+    <div class="credits">
+      <div>
+        <h5>Idea and content</h5>
+        <a href="https://www.facebook.com/shams.ahmed.340206/posts/pfbid02VdYoFJo6XWvRZ4TUENtu7XxH9VFeWWWBpDPT7vikep3wSzBaf2syk4YscLAcBpdRl" target="_blank" rel="noopener" data-cursor="Post">Shams Ahmed</a>
+        <p class="note">This site is based on her Facebook post, written in Arabic. Read the original through the link.</p>
+      </div>
+      <div>
+        <h5>Design and development</h5>
+        <p>Omar A. Saeed</p>
+      </div>
+      <div>
+        <h5>Verse translations</h5>
+        <p>Sahih International</p>
+        <p class="note">Lightly shortened in places.</p>
+      </div>
+    </div>
+    <p class="foot-ayah" lang="ar" dir="rtl">وَقُل رَّبِّ زِدْنِي عِلْمًا</p>
+    <p class="tr" style="margin:6px auto 0">“My Lord, increase me in knowledge.” <cite>(20:114)</cite></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
